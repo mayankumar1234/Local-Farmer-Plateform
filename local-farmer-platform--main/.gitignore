@@ -1,0 +1,47 @@
+# Dependencies
+# --------------
+# Ignore node_modules
+/node_modules
+/jspm_packages
+
+# Ignore lockfiles that are commonly ignored for libraries, but often included for applications
+# Uncomment the ones you want to ignore:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lockb
+
+# Testing & Debugging
+# --------------------
+# Ignore test output and coverage reports
+/coverage
+/.nyc_output
+/testem.json
+/junit.xml
+
+# Transpiled JavaScript
+# ----------------------
+# Ignore built files
+/dist
+/build
+/lib
+
+# Environment Variables & Configuration
+# -------------------------------------
+# Keep sensitive data like API keys and connection strings out of version control
+.env
+.env.development
+.env.production
+
+# IDEs & OS-specific files
+# -------------------------
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+# Other common OS/IDE files
+.idea/
+.DS_Store
+Thumbs.db
